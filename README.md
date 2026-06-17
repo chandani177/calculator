@@ -53,7 +53,7 @@ python Calculator.py
 
 ### Calculator Window
 
-![Calculator](screenshot1.png)
+![Calculator ScreenShot 1](ScreenShot1.png)
 
 ## Learning Outcomes
 
